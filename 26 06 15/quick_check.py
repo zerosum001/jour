@@ -1,7 +1,7 @@
 import csv, numpy as np, os, re
 from scipy.signal import savgol_filter
 
-SRC = r"E:\claude\jour\26 06 15\26 06 15"
+SRC = r".\26 06 15\26 06 15"
 files = sorted([f for f in os.listdir(SRC) if f.endswith('.csv')])
 
 print(f"文件数: {len(files)}")

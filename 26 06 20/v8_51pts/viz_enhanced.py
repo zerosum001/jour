@@ -9,7 +9,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import os
 
-OUT = r"E:\claude\jour\26 06 20\v8_51pts"
+OUT = r".\26 06 20\v8_51pts"
 
 # ===== V8 结果（硬编码，从上次运行复制） =====
 order = ['ResCNN-Std', 'ResCNN-Lite', 'CNN', 'CNN+LSTM', 'BiLSTM', 'SVM', 'GB']

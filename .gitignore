@@ -1,0 +1,49 @@
+# === 大文件 / 二进制 ===
+*.zip
+*.tar.gz
+*.rar
+
+# === 数据文件（太大不适合放 git） ===
+*.csv
+*.dat
+!requirements.txt
+
+# === 生成的图片 ===
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === 模型权重 ===
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# === 日志 ===
+*.log

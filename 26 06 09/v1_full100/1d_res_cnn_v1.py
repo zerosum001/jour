@@ -26,8 +26,8 @@ from scipy.signal import savgol_filter
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 print(f"设备: {device}")
 
-DATA_DIR = r"E:\claude\jour\26 06 09\26 06 09"
-OUT_DIR  = r"E:\claude\jour\26 06 09\v1_full100"
+DATA_DIR = r".\26 06 09\26 06 09"
+OUT_DIR  = r".\26 06 09\v1_full100"
 
 def load_file(filepath):
     wl_raw, i_raw = [], []

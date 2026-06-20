@@ -25,7 +25,7 @@ def control_spectrum_analyzer():
         instrument.write(f'WSS {start_wavelength},{stop_wavelength}')
 
         # 准备 CSV 文件
-        save_dir = r'E:\claude\jour\26 06 10\26 06 10'
+        save_dir = r'.\26 06 10\26 06 10'
         os.makedirs(save_dir, exist_ok=True)
 
         # 采集参数输入

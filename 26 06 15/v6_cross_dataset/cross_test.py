@@ -14,8 +14,8 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 SRC_V3 = r"e:\claude\jour\caiji"
-SRC_15 = r"E:\claude\jour\26 06 15\26 06 15"
-OUT    = r"E:\claude\jour\26 06 15\v6_cross_dataset"
+SRC_15 = r".\26 06 15\26 06 15"
+OUT    = r".\26 06 15\v6_cross_dataset"
 import os as _os; _os.makedirs(OUT, exist_ok=True)
 
 FILES_V3 = [

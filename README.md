@@ -61,7 +61,7 @@
 ## 环境依赖
 
 ```bash
-pip install torch numpy matplotlib scikit-learn scipy pyvisa
+pip install -r requirements.txt
 ```
 
 ## 使用方法
@@ -88,3 +88,9 @@ python compare_v8.py
 - 采样点数: 2001 点/扫描
 - 波长步进: ~10 pm
 - 扫描次数: 100 次/位移点
+
+## 注意事项
+
+- **数据文件**（`.csv`、`.zip`、`.png`）已通过 `.gitignore` 排除，不在仓库中
+- 运行代码前请先采集数据，或联系作者获取数据
+- 所有脚本使用相对路径，克隆后可直接运行

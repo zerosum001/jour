@@ -21,7 +21,7 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 SRC_DIR = r"e:\claude\jour\caiji"
-OUT_DIR = r"E:\claude\jour\26 06 10\v3_11pts"
+OUT_DIR = r".\26 06 10\v3_11pts"
 
 # ---- 数据加载 ----
 FILES = [

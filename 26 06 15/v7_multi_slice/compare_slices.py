@@ -18,8 +18,8 @@ from sklearn.ensemble import GradientBoostingRegressor
 from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-SRC = r"E:\claude\jour\26 06 15\26 06 15"
-OUT = r"E:\claude\jour\26 06 15\v7_multi_slice"
+SRC = r".\26 06 15\26 06 15"
+OUT = r".\26 06 15\v7_multi_slice"
 os.makedirs(OUT, exist_ok=True)
 
 # ============ 数据加载 ============

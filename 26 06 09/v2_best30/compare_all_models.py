@@ -22,8 +22,8 @@ from sklearn.ensemble import GradientBoostingRegressor
 from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-DATA_DIR = r"E:\claude\jour\26 06 09\26 06 09"
-OUT_DIR  = r"E:\claude\jour\26 06 09\v2_best30"
+DATA_DIR = r".\26 06 09\26 06 09"
+OUT_DIR  = r".\26 06 09\v2_best30"
 
 # ============ 数据加载 ============
 def load_file(fp):

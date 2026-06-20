@@ -1,0 +1,7 @@
+torch>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scikit-learn>=1.3
+scipy>=1.10
+pyvisa>=1.13
+pyvisa-py>=0.7
